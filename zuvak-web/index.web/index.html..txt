@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Nicotine Co. - Objavte Neopakovateľnú Kvalitu</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1 class="logo">Premium Chew</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active">Domov</a></li>
+                    <li><a href="produkty.html" title="Kategórie produktov">Kategórie</a></li>
+                    <li><a href="o_nas.html">O Nás</a></li>
+                    <li><a href="kontakt.html">Kontakt</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Objavte Esenciu Prémiového Tabaku.</h2>
+                <p>Ručne spracované, pre najnáročnejších. Sila, chuť a tradícia v každej porcii.</p>
+                <a href="produkty.html" class="btn btn-primary">Preskúmať Celú Ponuku</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <div class="feature-item">
+                <i class="icon">🌿</i>
+                <h3>Organická Kvalita</h3>
+                <p>Iba najčistejšie suroviny z kontrolovaných zdrojov.</p>
+            </div>
+            <div class="feature-item">
+                <i class="icon">🚀</i>
+                <h3>Expresné Doručenie</h3>
+                <p>Vaša objednávka je u vás do 24/48 hodín.</p>
+            </div>
+            <div class="feature-item">
+                <i class="icon">🔒</i>
+                <h3>Záruka Čerstvosti</h3>
+                <p>Hermeticky uzavreté balenie pre dokonalú chuť a silu.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="kategorie" class="categories">
+        <div class="container">
+            <h2>Naše Hlavné Kategórie</h2>
+            <div class="category-grid">
+                <a href="produkty.html?kat=silny" class="category-card">
+                    <img src="placeholder-silny.jpg" alt="Silné Porcie">
+                    <h3>Sila a Intenzita</h3>
+                    <p>Pre tých, ktorí vyžadujú maximálny zážitok.</p>
+                </a>
+                <a href="produkty.html?kat=ochuteny" class="category-card">
+                    <img src="placeholder-ochuteny.jpg" alt="Ochutené Porcie">
+                    <h3>Exotické Príchute</h3>
+                    <p>Mäta, citrusy a bobuľové ovocie v harmonickom spojení.</p>
+                </a>
+                <a href="produkty.html?kat=tradicia" class="category-card">
+                    <img src="placeholder-tradicia.jpg" alt="Tradičný Tabak">
+                    <h3>Klasická Tradícia</h3>
+                    <p>Návrat k overeným a čistým tabakovým profilom.</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="o_nas" class="about-cta">
+        <div class="container">
+            <p>Sme rodinná firma s desiatkami rokov skúseností. Dôverujte odborníkom.</p>
+            <a href="o_nas.html" class="btn btn-secondary">Prečítajte si Náš Príbeh</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Premium Chew. Všetky práva vyhradené.</p>
+            <div class="footer-links">
+                <a href="#">Obchodné Podmienky</a> | <a href="#">Zásady Ochrany Osobných Údajov</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

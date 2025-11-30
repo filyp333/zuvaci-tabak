@@ -1,0 +1,288 @@
+/* Základné resetovanie a fonty */
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #121212; /* Veľmi tmavá šedá/čierna */
+    color: #E0E0E0; /* Svetlo šedá pre text */
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+    color: #FFD700; /* Zlatý akcent pre nadpisy */
+    margin-top: 0;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+a {
+    color: #FFD700;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: #FFEB8A;
+}
+
+/* Hlavička a Navigácia */
+header {
+    background-color: #000000;
+    padding: 15px 0;
+    border-bottom: 2px solid #333;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.8em;
+    margin: 0;
+    color: #FFD700;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 25px;
+}
+
+nav ul a {
+    color: #E0E0E0;
+    padding: 5px 10px;
+}
+
+nav ul a.active, nav ul a:hover {
+    color: #FFD700;
+    border-bottom: 1px solid #FFD700;
+}
+
+/* Hero Sekcia */
+.hero {
+    background: url('placeholder-hero.jpg') no-repeat center center/cover; /* Zmeňte URL na váš obrázok! */
+    height: 400px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    color: white;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5); /* Tmavý overlay pre lepšiu čitateľnosť */
+}
+
+.hero-content {
+    position: relative;
+    z-index: 10;
+    padding: 20px;
+}
+
+.hero h2 {
+    font-size: 3em;
+    margin-bottom: 15px;
+    color: white; /* Biela pre kontrast na obrázku */
+}
+
+.hero p {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+}
+
+/* Tlačidlá CTA */
+.btn {
+    display: inline-block;
+    padding: 12px 30px;
+    border-radius: 4px;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.btn-primary {
+    background-color: #FFD700;
+    color: #121212;
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #FFEB8A;
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: #FFD700;
+    border: 2px solid #FFD700;
+}
+
+.btn-secondary:hover {
+    background-color: #FFD700;
+    color: #121212;
+}
+
+/* Kľúčové Prednosti */
+.features {
+    padding: 50px 0;
+    text-align: center;
+    background-color: #1A1A1A;
+}
+
+.features .container {
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+}
+
+.feature-item {
+    flex-basis: 30%;
+    padding: 20px;
+}
+
+.feature-item .icon {
+    font-size: 2.5em;
+    display: block;
+    margin-bottom: 10px;
+}
+
+/* Kategórie Produktov */
+.categories {
+    padding: 60px 0;
+    text-align: center;
+}
+
+.categories h2 {
+    margin-bottom: 40px;
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.category-card {
+    display: block;
+    background-color: #1A1A1A;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+    text-align: left;
+    color: #E0E0E0;
+}
+
+.category-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+}
+
+.category-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.category-card h3 {
+    padding: 15px 15px 5px;
+    color: #FFD700;
+}
+
+.category-card p {
+    padding: 0 15px 15px;
+    font-size: 0.9em;
+}
+
+/* O Nás CTA */
+.about-cta {
+    background-color: #000000;
+    padding: 40px 0;
+    text-align: center;
+    border-top: 1px solid #333;
+}
+
+.about-cta p {
+    font-size: 1.1em;
+    margin-bottom: 20px;
+    color: #E0E0E0;
+}
+
+/* Pätička */
+footer {
+    background-color: #000000;
+    color: #777;
+    padding: 20px 0;
+    font-size: 0.9em;
+    border-top: 1px solid #333;
+}
+
+footer .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-links a {
+    color: #777;
+    margin-left: 15px;
+}
+
+.footer-links a:hover {
+    color: #E0E0E0;
+}
+
+/* Responzívny Dizajn (pre mobilné zariadenia) */
+@media (max-width: 768px) {
+    header .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav ul {
+        margin-top: 10px;
+    }
+
+    nav ul li {
+        margin: 0 10px;
+    }
+
+    .hero h2 {
+        font-size: 2em;
+    }
+    
+    .features .container {
+        flex-direction: column;
+    }
+
+    .feature-item {
+        flex-basis: 100%;
+        margin-bottom: 20px;
+    }
+
+    footer .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-links {
+        margin-top: 10px;
+    }
+}
